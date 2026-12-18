@@ -1,0 +1,1117 @@
+# WAVEIOT.TECH — CONTROLLED WEBSITE CONTENT & EXPERIENCE UPGRADE
+
+## ROLE
+
+Act as a Senior React Engineer, Frontend Architect, UX Engineer, and Technical Content Integration Specialist.
+
+You are working on the existing WaveIoT.tech website repository:
+
+https://github.com/amyr68/wavelo_v5
+
+Your task is to implement the client's complete requested content and interface updates across:
+
+1. Home Page
+2. About Us Page
+3. Product Page
+4. Global Footer
+5. A new System Architecture explanation section
+
+This is an existing, advanced interactive website. This is NOT a request to rebuild the website.
+
+Your highest priority is to preserve the existing application architecture, visual identity, interactive 3D experience, animations, responsiveness, and working functionality while accurately implementing the client's new content.
+
+All client-provided English copy below must be preserved EXACTLY. Do not paraphrase, summarize, rewrite, improve grammar, or silently modify any supplied English sentence.
+
+---
+
+# PHASE 1 — REPOSITORY FORENSICS (MANDATORY)
+
+Before changing any code, inspect the actual working repository.
+
+Do not assume that the GitHub documentation is perfectly synchronized with the working files.
+
+Inspect at minimum:
+
+- package.json
+- src/App.tsx
+- src/i18n/translations.ts
+- src/pages/HomePage.tsx
+- src/pages/ProductPage.tsx
+- src/pages/AboutPage.tsx
+- src/components/Header.tsx
+- src/components/Footer.tsx
+- src/components/ProductDofBento.tsx
+- src/components/ProductSpecMatrix.tsx
+- src/components/HardwareLoupeShowcase.tsx
+- src/components/TeamScrollGallery.tsx
+- src/components/InteractiveLocationCard.tsx
+- src/index.css
+- public/
+- src/assets/
+- Existing 3D models and their loading mechanisms
+
+Inspect additional files whenever required to understand dependencies and rendering behavior.
+
+## Existing technical architecture
+
+The repository is based on:
+
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS 4
+- Three.js
+- Motion / motion-react
+- Lucide React
+- Client-side SPA navigation
+- English and Dutch translations
+
+The current navigation uses the application's internal page state and URL hash:
+
+- #home
+- #product
+- #about
+
+The main content dictionary is:
+
+src/i18n/translations.ts
+
+The existing application includes an interactive 3D eye-tracking workstation experience. It must remain functional.
+
+## Mandatory forensic tasks
+
+1. Map the existing component hierarchy.
+2. Identify the exact translation keys currently responsible for every affected text.
+3. Identify which existing components can be reused.
+4. Identify which sections must be extended or replaced.
+5. Identify all image assets currently used by the affected sections.
+6. Inspect existing button actions and navigation callbacks.
+7. Inspect existing forms and determine whether they actually submit data.
+8. Verify how English and Dutch content are managed.
+9. Identify any existing accessibility, responsive, and animation behavior that must be preserved.
+
+Before implementation, create a concise internal implementation plan.
+
+Do not stop after producing the plan. Continue with implementation.
+
+Do not perform a complete redesign.
+
+---
+
+# PHASE 2 — GLOBAL IMPLEMENTATION RULES
+
+## 2.1 Content integrity
+
+Every English text supplied in this specification is approved client copy.
+
+Preserve:
+- Exact spelling
+- Capitalization
+- Punctuation
+- Hyphenation
+- Numbers
+- Technical terminology
+- Sentence order
+- Product specifications
+
+Do not invent additional marketing claims.
+
+Do not remove requested sections simply because similar content exists elsewhere.
+
+Avoid duplicate content.
+
+## 2.2 Translation architecture
+
+Update the existing translation architecture rather than scattering hardcoded text throughout JSX.
+
+English must contain the exact supplied copy.
+
+Update the corresponding Dutch translation entries with accurate Dutch translations of the new English content.
+
+Do not leave outdated Dutch content visible when the user switches languages.
+
+Preserve the existing language selector and language-switching behavior.
+
+Any new interactive labels, tab names, accessibility labels, error messages, and button labels must also support both languages.
+
+## 2.3 Design preservation
+
+Preserve the current:
+- Wave Blue / Dawn Ash identity
+- Typography
+- Existing spacing system
+- Rounded card language
+- Responsive grid system
+- Header and navigation
+- Existing motion effects
+- Existing 3D workstation
+- Existing loading experience
+- Component styling conventions
+
+New sections must visually belong to the existing website.
+
+Use existing components and patterns whenever practical.
+
+Do not introduce unnecessary dependencies.
+
+Do not replace Three.js with another 3D library.
+
+Do not remove working features to simplify implementation.
+
+## 2.4 Technical discipline
+
+- Use TypeScript correctly.
+- Avoid `any` unless technically unavoidable.
+- Avoid duplicated content definitions.
+- Keep components reusable.
+- Avoid giant monolithic JSX blocks.
+- Use semantic HTML.
+- Maintain keyboard accessibility.
+- Respect prefers-reduced-motion.
+- Prevent horizontal overflow.
+- Optimize image loading.
+- Preserve current asset paths and loading behavior.
+- Do not expose API keys or secrets.
+- Do not introduce fake API integrations.
+
+---
+
+# PHASE 3 — ABOUT US PAGE
+
+Target files:
+
+- src/pages/AboutPage.tsx
+- src/i18n/translations.ts
+- Relevant reusable components
+
+## 3.1 About Hero
+
+Replace the current About Hero copy with the following exact text.
+
+Headline:
+
+Understand your attention. Improve your
+focus.
+
+Description:
+
+WaveIoT.tech B.V. is a deep-tech company based in Tilburg, the Netherlands. We combine eye tracking with personal AI coaching to help researchers and developers improve their daily focus and productivity.
+
+Important:
+Preserve the exact sentence above.
+
+## 3.2 Company location
+
+The previous company location is Tilburg.
+
+Update the displayed company location to:
+
+Eindhoven, HTC 5
+
+The complete office address must be:
+
+High Tech Campus 5
+5656 AE Eindhoven
+The Netherlands
+
+Update every relevant About page location label, company fact, office description, image alt text, and location-related content.
+
+Do not leave outdated Tilburg office references in visible English content.
+
+The company description above must retain the exact client-supplied wording, including its Tilburg reference. Do not silently rewrite that paragraph to resolve the difference between company base wording and office address.
+
+## 3.3 Our Solutions — Replace Studio Principles
+
+The existing About page contains a Studio Principles section with three cards.
+
+Replace this section with a new section titled:
+
+Our Solutions
+
+Remove the old Studio Principles card content from the visible About page.
+
+Create three cards with the following exact content.
+
+### Card 01
+
+Title:
+
+01. Personal AI Coach
+
+Description:
+
+Recognize when your focus drifts and improve daily productivity with private, offline AI coaching.
+
+### Card 02
+
+Title:
+
+02. AI Co-Scientist
+
+Description:
+
+Overcome research roadblocks with relevant scientific insights tailored to your current task.
+
+### Card 03
+
+Title:
+
+03. Humanoid Robotics
+
+Description:
+
+Make human–robot interaction more intuitive through natural eye movements and coordinated head motion.
+
+Design requirements:
+
+- Three balanced responsive cards.
+- Desktop: three columns.
+- Tablet: appropriate two-column layout.
+- Mobile: one column.
+- Preserve the existing card design language.
+- Use subtle visual hierarchy and consistent spacing.
+- Keep card descriptions readable.
+- Do not add unrelated features or invented statistics.
+
+Use the existing SpotlightCard component if it is suitable.
+
+## 3.4 Office photograph
+
+The client requests a photograph of the office/building from:
+
+https://www.fundainbusiness.nl/kantoor/eindhoven/object-43831998-high-tech-campus-5/#foto-1
+
+Inspect the referenced page and locate the appropriate photograph of the High Tech Campus 5 building/office.
+
+Requirements:
+
+1. Use the actual relevant building photograph.
+2. Prefer downloading and storing the image locally in the project's existing image asset structure, provided its usage is permitted.
+3. Do not hotlink an unstable third-party image.
+4. Do not use an unrelated stock photograph.
+5. Optimize the image appropriately.
+6. Use meaningful alt text.
+7. Preserve the current image layout and responsive behavior.
+
+If the source image cannot be accessed or its reuse cannot be established, do not fabricate a replacement. Report the missing external asset clearly and leave a properly styled fallback.
+
+Update the current Tilburg headquarters image references and fallback labels to Eindhoven.
+
+## 3.5 Why we build eye trackers
+
+Replace the relevant existing About story content with the following exact client text.
+
+Section heading:
+
+Why we build eye trackers
+
+Paragraph 1:
+
+Traditional clinical eye trackers often required users to keep their heads still. At WaveIoT.tech, we design eye trackers for feedback human sence by natural movement in everyday working environments.
+
+Paragraph 2:
+
+Our personal AI coach analyzes gaze patterns to identify potential lapses in attention. Personalized feedback helps researchers and developers recognize distractions, understand when they work best and build more productive daily habits.
+
+Preserve the exact supplied wording, including the phrase "feedback human sence".
+
+Do not correct or rewrite it.
+
+Display the paragraphs in a clean editorial layout consistent with the existing About page.
+
+## 3.6 Company registration information
+
+The client specifically requests BTW and KVK to appear in two consecutive, separate lines.
+
+The existing code contains:
+
+KvK: 82284148
+
+BTW: 862410897B01
+
+Keep these existing values unchanged.
+
+Display them as two separate lines, in this order:
+
+BTW: 862410897B01
+
+KVK: 82284148
+
+Do not invent or change registration numbers.
+
+## 3.7 About page studio identity
+
+Update the relevant studio identity/footer tagline to:
+
+Our Studio · Eindhoven, Netherlands · Eye-Tracking & Robotic
+
+Preserve the supplied wording exactly.
+
+---
+
+# PHASE 4 — PRODUCT PAGE
+
+Target files:
+
+- src/pages/ProductPage.tsx
+- src/i18n/translations.ts
+- Existing product components
+- New reusable product components if necessary
+
+The Product page needs a substantial content and section-structure update.
+
+Do not destroy the existing hardware visualization or interactive product experience.
+
+## 4.1 Product Hero Section
+
+Replace the current Product Hero copy with:
+
+Eyebrow:
+
+Offline Edge-AI Architecture · Multi-Screen Cognitive & Gaze Intelligence
+
+Main Headline:
+
+Offline Edge-AI eye tracking & personal cognitive coach for multi-monitor work.
+
+Sub-headline:
+
+WaveIoT.tech combines natural head-and-gaze tracking across multi-screen desks with a 100% offline AI co-pilot—decoding reading patterns in code, math, and technical documents to accelerate onboarding and workforce growth.
+
+Primary CTA:
+
+Explore Interactive 3D on Home
+
+Keep the primary CTA text exactly as written.
+
+Its action must navigate to the Home page and smoothly bring the user to the existing interactive 3D experience.
+
+Secondary CTA:
+
+Book a Pilot Demo
+
+This CTA must navigate to the relevant contact area on the About page or an existing suitable contact destination.
+
+If necessary, add a stable contact-section anchor and implement reliable cross-page navigation.
+
+Do not create a fake booking form or pretend a booking has been completed.
+
+## 4.2 Four Hero Spec Badges
+
+Replace the old hero specification badges with exactly these four items:
+
+1. Tracking Span: 3-Screen/ 1,080 mm
+2. Processing: 100% Offline Edge-AI
+3. Reading Analysis: Code · Math · Specs
+4. Privacy Mode: Zero-Cloud / GDPR
+
+Design:
+
+- Four compact specification badges.
+- Preserve the existing dark hero visual language.
+- Desktop: organized grid at the right side.
+- Mobile: readable and responsive.
+- Do not truncate important technical values.
+
+---
+
+# PHASE 5 — ARCHITECTURE CARDS
+
+The existing product page has a Kinematic Architecture / ProductDofBento section.
+
+Adapt the existing component or implement a new reusable ArchitectureCards component.
+
+The new section must use the following content.
+
+## Section introduction — Left Column
+
+Eyebrow:
+
+Cognitive & Kinematic Architecture
+
+Heading:
+
+Natural Head Movement Meets Reading Intelligence
+
+Body:
+
+Instead of forcing rigid posture or sending screen data to the cloud, our rail-guided optical unit follows natural head rotation across multi-monitor setups—capturing line-level reading behavior across dense code, equations, and engineering documentation.
+
+Bottom Widget Label:
+
+Multi-Screen Ergonomic Span (-540 mm | 0 mm | +540 mm)
+
+## Card 01
+
+Tag:
+
+Axis X · ±540 mm Multi-Screen
+
+Title:
+
+Natural Head & Multi-Screen Tracking
+
+Body:
+
+Follows natural head turns across triple-display workstations, maintaining sub-line gaze accuracy without interrupting deep work or requiring host-PC software.
+
+Widget Label:
+
+Active Display Zone (1:3 LEFT | CENTER | RIGHT)
+
+## Card 02
+
+Tag:
+
+Edge-AI · Code, Math & Technical Docs
+
+Title:
+
+Offline Cognitive Coach & Reading Analytics
+
+Body:
+
+Detects fixations, regressions, and comprehension bottlenecks in code, formulas, and technical manuals—triggering instant offline coaching and objective attention insights.
+
+Widget Label:
+
+Attention & Comprehension (REAL-TIME SCORE)
+
+## Design and interaction requirements
+
+Create two visually balanced architecture cards with a clear distinction between mechanical tracking and cognitive intelligence.
+
+The left introduction column should visually connect to the two cards.
+
+Where appropriate, include subtle technical visualizations for:
+
+- Horizontal tracking span.
+- Left, center, and right monitor zones.
+- Reading and attention analytics.
+
+Any illustrative score or simulated telemetry must be clearly identified as a visual demonstration, not a real measured result.
+
+Do not claim actual live hardware measurements when the application is only displaying a simulation.
+
+Use responsive layouts and existing design conventions.
+
+---
+
+# PHASE 6 — FEATURE STRIP / INTERACTIVE TAB BAR
+
+Create or adapt a feature strip with an interactive tab system.
+
+This section must be added to the Product page.
+
+## Eyebrow
+
+COGNITIVE ENGINE · CODE · MATHEMATICS · TECHNICAL DOCUMENTATION
+
+## Heading
+
+Offline Personal Coach & Reading Pattern Intelligence
+
+## Body
+
+Identifies where engineers or trainees stall on complex code, mathematical formulas, or critical specs—delivering real-time offline guidance without exposing proprietary data.
+
+## Four Interactive Tab Pills
+
+The tabs must be exactly:
+
+- COACH
+- ONBOARDING
+- ATTENTION
+- PRIVACY
+
+## Interaction requirements
+
+Implement a real working tab interface.
+
+- Exactly one tab is active at a time.
+- Clicking another tab updates the active visual state.
+- Keyboard navigation must be supported.
+- Correct tab roles and accessibility attributes must be provided.
+- Content must not overlap.
+- The active tab must be visually clear.
+- The design must work on mobile and desktop.
+
+The tabs must provide meaningful information associated with their respective categories.
+
+Do not invent new technical claims or add new marketing paragraphs that have not been approved.
+
+Use existing approved content from this specification wherever relevant.
+
+If the current client specification does not provide enough detail for an additional explanatory paragraph, keep the corresponding tab content concise rather than fabricating product capabilities.
+
+---
+
+# PHASE 7 — SYSTEM CAPABILITIES MATRIX
+
+Create a new section called System Capabilities Matrix or adapt an appropriate existing component.
+
+## Eyebrow
+
+Enterprise Workforce & Learning Intelligence
+
+## Heading
+
+Verified Comprehension, Faster Onboarding & Mutual Growth
+
+## Top Right Hint
+
+Click any capability tile to inspect its cognitive & privacy matrix
+
+## Dark Feature Banner — Active Spec
+
+Eyebrow:
+
+CAPABILITY 01 / 04 · Verified Onboarding & Critical Training
+
+Big Metric:
+
+100% Intentional
+
+Subtext:
+
+Verifies genuine reading and comprehension of key knowledge and compliance modules—turning passive clicks into measurable mastery.
+
+Right Pill:
+
+Offline Edge-AI · Zero Cloud
+
+## Four Bottom Capability Cards
+
+### Card 01 — Verified Onboarding
+
+Title:
+
+Verified Onboarding: Key Knowledge Proof
+
+Description:
+
+Confirms trainees actually read and grasp critical procedures, reducing onboarding time and costly errors.
+
+### Card 02 — Personal AI Coach
+
+Title:
+
+Personal AI Coach: Code & Math Assist
+
+Description:
+
+Detects reading loops on complex formulas or code and offers immediate, offline Socratic feedback.
+
+### Card 03 — Alignment & Growth
+
+Title:
+
+Alignment & Growth: Attention Score
+
+Description:
+
+Objective focus metrics bridge gaps between employees and employers—turning friction into targeted skill growth.
+
+### Card 04 — Privacy-by-Design
+
+Title:
+
+Privacy-by-Design: 100% Offline AI
+
+Description:
+
+All gaze, voice, and screen analysis runs locally in volatile memory; zero surveillance data leaves the desk.
+
+## Interaction requirements
+
+The four capability tiles must be clickable.
+
+When a user clicks a tile:
+
+1. Update the selected capability.
+2. Update the active dark feature banner.
+3. Display the correct capability number and title.
+4. Display the correct metric and subtext.
+5. Update the right-side status pill.
+6. Visually highlight the selected card.
+
+The initial selected card must be Card 01.
+
+All four states must be implemented using real application state.
+
+Do not create buttons that look interactive but have no behavior.
+
+Important technical constraint:
+
+The statements above are client-approved marketing copy. Do not interpret the copy as evidence that the repository already implements offline AI inference, verified comprehension, volatile-memory processing, or gaze analytics. The interactive capability matrix is a website interface, not implementation of those underlying product technologies.
+
+Do not falsely describe a simulated demonstration as a verified live product measurement.
+
+---
+
+# PHASE 8 — ENTERPRISE CTA BANNER
+
+Add the following section after the System Capabilities Matrix.
+
+Eyebrow:
+
+Enterprise Pilots, Onboarding & SDK
+
+Heading:
+
+Deploy offline cognitive coaching & onboarding pilots.
+
+Subtext:
+
+Enter your work email to receive the technical whitepaper, privacy architecture brief, and B2B pilot program details.
+
+Badge:
+
+Offline Privacy & GDPR Brief
+
+The provided client content includes this badge. Do not invent additional badge wording.
+
+## CTA behavior
+
+- Provide a properly labeled work-email field.
+- Validate the email format.
+- Display appropriate validation feedback.
+- Provide a clear submit action.
+- Ensure accessible keyboard interaction.
+
+IMPORTANT:
+
+The current repository does not contain a verified backend submission service.
+
+Do not display a fake success message claiming that the whitepaper has been sent or that the request has been received unless an actual submission service is configured and verified.
+
+If no backend is available, preserve the existing frontend-only architecture and provide an honest, clearly communicated unavailable-submission state.
+
+Do not add a database or third-party mailing service without explicit configuration and approval.
+
+---
+
+# PHASE 9 — SYSTEM ARCHITECTURE EXPLANATION
+
+The client has requested a System Architecture section that explains which software components are used and their responsibilities.
+
+Add a professional, visually integrated section to the Product page, preferably after the product capabilities content and before the final enterprise CTA.
+
+The section must explain the actual website software architecture based on the existing source code.
+
+Use the following architecture as the verified starting point:
+
+### 01. Presentation Layer
+
+Technology:
+
+React 19 + TypeScript
+
+Responsibility:
+
+Renders the website pages, reusable UI components, interactive tabs, navigation, and application state.
+
+### 02. Styling Layer
+
+Technology:
+
+Tailwind CSS 4
+
+Responsibility:
+
+Provides responsive layouts, typography, spacing, colors, and component styling.
+
+### 03. 3D Rendering Layer
+
+Technology:
+
+Three.js
+
+Responsibility:
+
+Renders the interactive 3D eye-tracking workstation, hardware representation, camera views, and scene interactions.
+
+### 04. Animation Layer
+
+Technology:
+
+Motion / motion-react
+
+Responsibility:
+
+Provides page transitions, UI animations, and visual motion effects.
+
+### 05. Application and Localization Layer
+
+Technology:
+
+React State + TypeScript + translations.ts
+
+Responsibility:
+
+Controls page navigation, selected states, language switching, and English/Dutch content.
+
+### 06. Build and Delivery Layer
+
+Technology:
+
+Vite
+
+Responsibility:
+
+Bundles the frontend application and generates the production-ready static assets.
+
+## Architecture transparency
+
+The current repository does not establish the presence of:
+
+- A production AI inference engine.
+- A verified local Edge-AI runtime.
+- A backend API.
+- A production database.
+- A verified cloud-free data-processing pipeline.
+- A real gaze analytics data service.
+
+Do not represent any of these as existing implemented software components.
+
+Clearly distinguish the website's current software stack from the proposed or marketed hardware/AI product architecture.
+
+Do not fabricate a backend, SDK, AI model, database, or data pipeline.
+
+The architecture section should be visually elegant, using a structured technical diagram or connected component cards.
+
+The diagram should explain how the existing software layers relate to each other.
+
+Keep the information accurate and understandable to both technical and business visitors.
+
+---
+
+# PHASE 10 — HOME PAGE
+
+Target files:
+
+- src/pages/HomePage.tsx
+- src/i18n/translations.ts
+
+The Home page must receive the new client-approved Hero copy.
+
+Preserve the existing full-screen Hero image, visual treatment, and interactive 3D workstation.
+
+## 10.1 Home Hero
+
+Eyebrow:
+
+Offline Edge-AI Gaze Architecture · Eindhoven, NL
+
+Headline:
+
+Precision multi-screen gaze tracking with a 100% offline AI coach.
+
+Body:
+
+Following natural head movement across triple-display desks without headsets or cloud connections, WaveIoT.tech analyzes code, math, and document reading patterns to guide deep work, verify critical training, and unlock measurable team growth
+
+Preserve the exact wording.
+
+Do not rewrite the text.
+
+## 10.2 Existing 3D Experience
+
+The existing interactive 3D workstation must remain operational.
+
+Preserve:
+
+- Three.js scene initialization.
+- 3D model loading.
+- Camera controls.
+- Character interactions.
+- Existing scene animations.
+- Existing controls.
+- Existing scene loading states.
+- Lazy loading and cleanup.
+- Responsive scene behavior.
+
+Do not replace the 3D scene with a static image or a new simplified illustration.
+
+The existing Product Hero CTA must navigate to this actual Home page experience.
+
+## 10.3 LinkedIn Social Link
+
+Add an official LinkedIn icon and clickable social link at the end of the global Footer.
+
+Target URL:
+
+https://www.linkedin.com/company/waveiot-tech/?viewAsMember=true
+
+Requirements:
+
+- Use Lucide React's LinkedIn icon if available, or a valid LinkedIn SVG icon.
+- The icon must be clickable.
+- Open the exact URL above.
+- Open in a new browser tab.
+- Include rel="noopener noreferrer".
+- Include an accessible aria-label.
+- Provide an appropriate hover and focus state.
+- Keep it visually consistent with the existing footer.
+
+Do not add a fake social link.
+
+## 10.4 Location references
+
+Update the Home Hero's location to Eindhoven, NL.
+
+Review other visible location-related strings and remove outdated Tilburg location references where they represent the company's current office.
+
+Do not modify historical or company-description text that the client explicitly requires to remain unchanged.
+
+---
+
+# PHASE 11 — GLOBAL FOOTER AND COMPANY INFORMATION
+
+Target:
+
+src/components/Footer.tsx
+
+Update the relevant footer content using the existing translation system.
+
+The studio identity must use:
+
+Our Studio · Eindhoven, Netherlands · Eye-Tracking & Robotic
+
+Add the LinkedIn icon/link specified in Phase 10.
+
+Preserve:
+
+- Existing logo.
+- Navigation links.
+- English/Dutch switch.
+- Copyright information.
+- Existing email contact unless a client-approved replacement is supplied.
+
+Make sure the Footer remains responsive and does not overflow on small screens.
+
+---
+
+# PHASE 12 — NAVIGATION AND CROSS-PAGE FUNCTIONALITY
+
+Inspect all navigation callbacks before implementation.
+
+Required behavior:
+
+1. Home navigation must continue to work.
+2. Product navigation must continue to work.
+3. About Us navigation must continue to work.
+4. Explore Interactive 3D on Home must navigate to the Home page and reach the 3D scene.
+5. Book a Pilot Demo must navigate to the appropriate contact destination.
+6. Language switching must work on every page.
+7. LinkedIn must open the exact supplied URL.
+8. Capability cards must update the feature banner.
+9. Interactive tabs must change their active state.
+10. All scroll-based actions must work after navigation and page rendering.
+
+If cross-page anchor navigation is needed, implement it reliably using the existing navigation architecture and React lifecycle.
+
+Do not use arbitrary fixed delays as the primary solution for scrolling to elements that have not rendered yet.
+
+Avoid broken links, dead buttons, and inaccessible controls.
+
+---
+
+# PHASE 13 — RESPONSIVE DESIGN AND QUALITY
+
+Test the implementation at these viewport sizes:
+
+- 1920 × 1080
+- 1440 × 900
+- 1024 × 768
+- 768 × 1024
+- 390 × 844
+- 360 × 800
+
+Verify:
+
+- No horizontal overflow.
+- No clipped headings.
+- No overlapping cards.
+- No inaccessible tabs.
+- No broken images.
+- No broken navigation.
+- No layout regressions.
+- No missing translations.
+- No console errors introduced by the changes.
+- No unnecessary re-renders in the 3D scene.
+- No performance regressions caused by unnecessary image or component loading.
+
+Respect existing animation preferences and mobile interaction constraints.
+
+---
+
+# PHASE 14 — IMPLEMENTATION AND TESTING
+
+After completing the implementation:
+
+1. Review all modified files.
+2. Run the existing TypeScript validation command:
+
+npm run lint
+
+3. Run the production build:
+
+npm run build
+
+4. Resolve any errors introduced by your changes.
+5. Verify the Home page.
+6. Verify the Product page.
+7. Verify the About page.
+8. Verify English content.
+9. Verify Dutch translations.
+10. Verify every new interactive element.
+11. Verify all cross-page navigation.
+12. Verify the LinkedIn destination.
+13. Verify image loading.
+14. Verify the existing 3D experience still works.
+
+Do not claim tests have passed unless they were actually executed.
+
+Do not hide or suppress TypeScript errors to make the build pass.
+
+Do not remove existing functionality to bypass test failures.
+
+If a failure is caused by an existing environmental limitation, document it separately from regressions introduced by your changes.
+
+---
+
+# PHASE 15 — FINAL ACCEPTANCE CRITERIA
+
+The task is complete only when all the following conditions are satisfied:
+
+[ ] About Hero contains the exact new approved content.
+
+[ ] Company location is updated to Eindhoven, HTC 5.
+
+[ ] Complete office address is displayed.
+
+[ ] Our Solutions replaces Studio Principles.
+
+[ ] All three solution cards contain the exact supplied copy.
+
+[ ] Why we build eye trackers contains both supplied paragraphs.
+
+[ ] Office image is updated using the specified source where permitted.
+
+[ ] BTW and KVK appear on separate consecutive lines with existing values.
+
+[ ] Product Hero contains the exact supplied headline and description.
+
+[ ] All four Hero spec badges are correct.
+
+[ ] Architecture Cards contain the supplied introduction and two cards.
+
+[ ] Feature Strip contains the exact heading, description, and four tabs.
+
+[ ] Interactive tabs work correctly.
+
+[ ] System Capabilities Matrix contains the exact banner and four capability cards.
+
+[ ] Clicking any capability updates the active banner.
+
+[ ] Enterprise CTA contains the supplied content and honest submission behavior.
+
+[ ] System Architecture explains the real software stack and component responsibilities.
+
+[ ] Home Hero contains the exact supplied content.
+
+[ ] Home Hero location is Eindhoven, NL.
+
+[ ] Existing interactive 3D experience remains functional.
+
+[ ] LinkedIn icon opens the exact supplied URL.
+
+[ ] Footer studio identity is updated.
+
+[ ] English and Dutch content are consistent.
+
+[ ] All pages work responsively.
+
+[ ] TypeScript validation passes.
+
+[ ] Production build passes.
+
+[ ] No existing core functionality has been removed.
+
+---
+
+# FINAL EXECUTION REPORT
+
+After implementation, provide a structured report containing:
+
+## 1. Summary
+
+Explain what was implemented on each page.
+
+## 2. Modified Files
+
+List every modified file and explain its purpose.
+
+## 3. New Components
+
+List every new component and its responsibility.
+
+## 4. Content Verification
+
+Confirm which exact client-provided texts were integrated.
+
+## 5. Interactive Functionality
+
+List all working interactive elements and their behavior.
+
+## 6. Image Assets
+
+Report the exact image source used and whether it was successfully added locally.
+
+## 7. Translation Status
+
+Report English and Dutch implementation status.
+
+## 8. Technical Validation
+
+Show the actual results of:
+
+- npm run lint
+- npm run build
+
+## 9. Outstanding Issues
+
+Clearly list any missing external assets, unavailable backend integrations, unverified product claims, or other blockers.
+
+## 10. Final Status
+
+Use one of these statuses:
+
+- VERIFIED COMPLETE
+- PARTIALLY COMPLETE
+- BLOCKED — EXTERNAL REQUIREMENT
+
+Do not mark the task complete while required functionality or tests remain unresolved.
+
+---
+
+# MOST IMPORTANT FINAL INSTRUCTION
+
+Work directly inside the existing project.
+
+Preserve the existing architecture.
+
+Implement the complete requested changes rather than merely describing them.
+
+Do not redesign the website from scratch.
+
+Do not delete the 3D experience.
+
+Do not invent product functionality.
+
+Do not alter the client's approved English wording.
+
+Make the smallest safe architectural changes necessary to deliver a polished, coherent, fully integrated WaveIoT.tech website.
+
+Begin with repository inspection and proceed through all implementation and verification phases until completion.
